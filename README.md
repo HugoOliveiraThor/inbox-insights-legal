@@ -1,16 +1,29 @@
-# Inbox Insights - Documentação e Privacidade
+# Inbox Insights - Legal & Privacy
 
-Este repositório contém a documentação oficial e a política de privacidade da extensão **Inbox Insights** para o Google Chrome.
+Este repositório contém a documentação legal obrigatória para a extensão **Inbox Insights**, disponível na Chrome Web Store.
 
-## Sobre a Extensão
+## 🔒 Política de Privacidade
 
-O **Inbox Insights** é uma ferramenta de produtividade desenvolvida para ajudar usuários do Gmail a gerenciar seu armazenamento, identificar remetentes pesados e facilitar o cancelamento de assinaturas (unsubscriptions).
+A privacidade dos usuários é o pilar central deste projeto. Para garantir a transparência exigida pelo Google e a segurança dos dados dos nossos usuários, a política de privacidade detalhada pode ser acessada no link abaixo:
 
-## Política de Privacidade
-
-A nossa Política de Privacidade oficial pode ser acessada através do link abaixo:
-👉 [Clique aqui para ler a Política de Privacidade](https://seu-usuario.github.io/inbox-insights-docs/)
+👉 **[Página de Política de Privacidade](https://hugooliveirathor.github.io/inbox-insights-legal/)**
 
 ---
 
-_Nota: Este repositório não contém o código-fonte da extensão, sendo utilizado apenas para fins de conformidade com as diretrizes da Chrome Web Store._
+## ℹ️ Sobre a Extensão
+
+O **Inbox Insights** é uma ferramenta de produtividade que ajuda você a:
+
+- Analisar o espaço ocupado por remetentes no Gmail.
+- Identificar newsletters para descadastro rápido.
+- Gerenciar o armazenamento da conta de forma eficiente.
+
+## 🛠️ Detalhes Técnicos (Privacidade)
+
+- **Processamento Local:** Toda a lógica de análise de dados é executada no lado do cliente (browser).
+- **Sem Servidores Externos:** Não possuímos bancos de dados externos para armazenar informações dos e-mails dos usuários.
+- **Segurança:** A comunicação com a API do Gmail é feita via OAuth2, seguindo os mais altos padrões de segurança do Google.
+
+---
+
+_Este repositório é mantido por [Hugo Oliveira](https://github.com/HugoOliveiraThor) apenas para fins de conformidade e documentação._
